@@ -1,3 +1,23 @@
+
+
+
+全新推出 QWPad 企业微信 PAD 协议云端 API，无需部署 Windows 环境，无需安装指定版本的企业微信客户端，通过云端 API 即可接入企业微信。
+
+* 支持企业微信扫码登录、云端账号托管
+* 支持私聊、外部群聊、消息收发
+* 支持联系人、客户及群组管理
+* 支持 HTTP API、WebSocket、Webhook
+* 支持 MCP、Skills 及 AI Agent 集成
+* 支持云端服务及企业私有化部署
+
+适用于 AI 机器人、智能客服、FastGPT、Dify、CRM、SCRM 等业务系统。
+
+🌐 官方网站：https://qwpad.com⁠￼
+
+📚 API 开发文档：https://api.qwpad.com⁠￼
+
+新项目推荐使用 QWPad 云端 API，原有本地客户端方案及历史版本继续保留。
+
 # Dify-企微机器人
 
 ## Dify-Enterprise-WeChat-bot
